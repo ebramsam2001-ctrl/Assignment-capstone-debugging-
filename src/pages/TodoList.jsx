@@ -18,8 +18,8 @@ const TodoList = () => {
       <div className="row">
         <div className="col-md-7">
           <div className="list-group shadow-sm border-0">
-            {tasks.map((t) => (
-              <TodoItem task={t} />
+            {myTasks.map((t) => (
+              <TodoItem key={t.id} task={t} />
             ))}
           </div>
         </div>
